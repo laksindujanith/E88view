@@ -8,8 +8,8 @@ Many low-cost Wi-Fi cameras allow only **one active RTSP connection at a time**.
 
 ## Repository Files
 
-* `cctv_live_record.sh` — Ready-to-run Linux bash script for live viewing + 10-minute segmented recording with auto-reconnect (automatically creates `$HOME/Videos/cctv`).
-* `cctv_live_record.bat` — Ready-to-run Windows batch script for live viewing + 10-minute segmented recording with auto-reconnect (saves to `C:\cctv`).
+* `cctvLinux.sh` — Ready-to-run Linux bash script for live viewing + 10-minute segmented recording with auto-reconnect (automatically creates `$HOME/Videos/cctv`).
+* `cctvWindows.bat` — Ready-to-run Windows batch script for live viewing + 10-minute segmented recording with auto-reconnect (saves to `C:\cctv`).
 * `README.md` — Complete setup and usage guide.
 
 ---
